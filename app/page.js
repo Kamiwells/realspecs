@@ -61,7 +61,9 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-black text-slate-100">
       <main className="mx-auto max-w-3xl p-8">
-        <h1 className="mb-4 text-3xl font-semibold">Submit compatibility result</h1>
+        <h1 className="mb-4 text-3xl font-semibold">
+          Submit compatibility result
+        </h1>
         <form noValidate onSubmit={handleSubmit} className="space-y-4">
           <div>
             <label htmlFor="laptopModel" className="block text-sm font-medium">
@@ -93,7 +95,9 @@ export default function Home() {
               required
               className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 focus:border-emerald-500 focus:outline-none"
             />
-            {errors.cpu && <p className="mt-1 text-sm text-red-400">{errors.cpu}</p>}
+            {errors.cpu && (
+              <p className="mt-1 text-sm text-red-400">{errors.cpu}</p>
+            )}
           </div>
 
           <div>
@@ -109,7 +113,9 @@ export default function Home() {
               required
               className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 focus:border-emerald-500 focus:outline-none"
             />
-            {errors.gpu && <p className="mt-1 text-sm text-red-400">{errors.gpu}</p>}
+            {errors.gpu && (
+              <p className="mt-1 text-sm text-red-400">{errors.gpu}</p>
+            )}
           </div>
 
           <div>
@@ -130,7 +136,9 @@ export default function Home() {
               <option value="16GB">16GB</option>
               <option value="32GB">32GB</option>
             </select>
-            {errors.ram && <p className="mt-1 text-sm text-red-400">{errors.ram}</p>}
+            {errors.ram && (
+              <p className="mt-1 text-sm text-red-400">{errors.ram}</p>
+            )}
           </div>
 
           <div>
@@ -189,7 +197,9 @@ export default function Home() {
               <option value="Playable with tweaks">Playable with tweaks</option>
               <option value="Not recommended">Not recommended</option>
             </select>
-            {errors.result && <p className="mt-1 text-sm text-red-400">{errors.result}</p>}
+            {errors.result && (
+              <p className="mt-1 text-sm text-red-400">{errors.result}</p>
+            )}
           </div>
 
           <div>
@@ -206,7 +216,9 @@ export default function Home() {
               onChange={handleChange}
               className="mt-1 w-full rounded-lg border border-slate-700 bg-slate-900 px-3 py-2 focus:border-emerald-500 focus:outline-none"
             />
-            {errors.fps && <p className="mt-1 text-sm text-red-400">{errors.fps}</p>}
+            {errors.fps && (
+              <p className="mt-1 text-sm text-red-400">{errors.fps}</p>
+            )}
           </div>
 
           <div className="flex items-center justify-between">
