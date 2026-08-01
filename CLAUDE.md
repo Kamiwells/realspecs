@@ -29,3 +29,10 @@ laptops, based on real-world tested data rather than official spec sheets.
   explicitly ask for code
 - Explain new React/Next.js concepts briefly before using them, since
   I'm new to the framework
+
+## Project-specific rules from workflow drill
+
+- Do not invent form fields or verdict values: always match the existing data model and copy the exact labels/options I specify.  
+- For forms with custom React validation and tests, add `noValidate` on the `<form>` or explicitly decide when native browser validation should be disabled.
+- Treat AI-generated build and test configs (Jest, Babel, SWC) as hypotheses: propose changes, but keep them scoped so they do not break Next.js defaults.
+- When generating features, prefer a simple, spec-accurate v0 over extra UI flourishes (dark themes, side panels, persistence) unless I explicitly ask for them.
