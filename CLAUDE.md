@@ -1,5 +1,8 @@
 # CLAUDE.md
 
+## Voice card
+Direct, clear, honest, light wit, confident, no-jargon
+
 ## Project
 
 realspecs — a game compatibility checker for budget & integrated-graphics

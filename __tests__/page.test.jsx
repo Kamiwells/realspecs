@@ -1,7 +1,7 @@
 import React from "react";
 import { render, fireEvent, screen } from "@testing-library/react";
 import "@testing-library/jest-dom";
-import Home from "../app/page";
+import Home from "../app/submit/page";
 
 describe("Compatibility form", () => {
   test("does not submit with empty required fields", () => {
